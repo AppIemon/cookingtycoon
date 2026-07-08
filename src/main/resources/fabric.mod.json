@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "cooking_tycoon",
+  "version": "0.1.0",
+  "name": "Cooking Tycoon",
+  "description": "서버사이드 전용 요리 타이쿤 모드",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.cookingtycoon.CookingTycoonMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "26.2",
+    "fabric-api": "*"
+  }
+}
