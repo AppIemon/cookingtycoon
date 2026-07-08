@@ -1,14 +1,13 @@
 package com.cookingtycoon.shop;
 
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 
 import java.util.ArrayList;
 import java.util.List;
 
 /**
  * !!! 여기가 실제 "재료 상점" 판매 목록 !!!
- * 예시 재료 몇 개만 넣어놨음 - 요리 레시피(CookRecipeRegistry)에서 쓰는 재료 기준으로 채우면 됨.
  */
 public class ShopRegistry {
 
